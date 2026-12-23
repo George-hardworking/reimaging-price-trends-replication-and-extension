@@ -227,4 +227,7 @@ __marimo__/
 CLAUDE.md
 
 # Tests
-/tests 
+/tests
+
+# Paper / LaTeX manuscripts (local only)
+/paper/
